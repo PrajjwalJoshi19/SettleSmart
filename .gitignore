@@ -1,0 +1,64 @@
+# ───────────────────────────────────────────
+#  SettleSmart — .gitignore
+#  Everything listed here will NEVER be pushed to GitHub
+# ───────────────────────────────────────────
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Environment variables (NEVER push these — contain passwords/secrets) ===
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+server/.env
+client/.env
+
+# === Build output ===
+dist/
+build/
+.vite/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+*.egg-info/
+.Python
+
+# === ML model files (trained locally, not pushed) ===
+ml_service/models/*.pkl
+
+# === OS files ===
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# === Editor/IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Logs ===
+*.log
+logs/
+
+# === Misc ===
+.cache/
+.temp/
+
+doc_4_complete_build.md
+doc_7_deployment_github_render_vercel.md
