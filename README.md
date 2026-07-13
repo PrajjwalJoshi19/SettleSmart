@@ -2,8 +2,8 @@
 
 > An intelligent, real-time expense splitting application that minimizes transactions and uses machine learning to detect anomalies.
 
-[![Render Deploy](https://img.shields.io/badge/Render-Deployed-success?style=flat&logo=render)](https://render.com)
-[![Vercel Deploy](https://img.shields.io/badge/Vercel-Deployed-black?style=flat&logo=vercel)](https://vercel.com)
+[![Render Deploy](https://img.shields.io/badge/Render-Deployed-success?style=flat&logo=render)](https://settlesmart-ws0y.onrender.com)
+[![Vercel Deploy](https://img.shields.io/badge/Vercel-Deployed-black?style=flat&logo=vercel)](https://settle-smart-three.vercel.app)
 
 SettleSmart takes the pain out of group expenses. Whether you're going on a trip, sharing a flat, or just splitting a dinner, SettleSmart instantly calculates the absolute minimum number of transactions needed for everyone to get paid back.
 
